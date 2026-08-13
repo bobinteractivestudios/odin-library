@@ -31,6 +31,20 @@ function addBookToPage(book) {
     const div = document.createElement('div');
     div.appendChild(title);
     div.appendChild(author);
+
+    // remove button
+
+    const removeBtn = document.createElement('button')
+    removeBtn.innerText = 'remove book';
+    div.appendChild(removeBtn);
+    div.dataset.id = book.id;
+    removeBtn.addEventListener("click", () => {
+        div.remove()
+    })
+
+    // read button
+
+    // add div to the container
     container.appendChild(div);
 }
 
@@ -53,6 +67,8 @@ showButton.addEventListener("click", () => {
 closeButton.addEventListener("click", () => {
   dialog.close();
 });
+
+// "Remove Book" removes a book 
 
 
 /* form */
