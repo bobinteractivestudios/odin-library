@@ -1,2 +1,2 @@
 # odin-library
-library javascript exercise 
+library javascript exercise prototypical inheritance and object constructors.
